@@ -10,7 +10,7 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'actions/setup-java@v6.3.0'
         - 'actions/upload-artifact@v7.0.2'
-        - 'jdx/mise-action@v5.3.0'
+        - 'jdx/mise-action@v5.6.0'
     '.github/workflows/benchmarks.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
@@ -18,7 +18,7 @@ workflows:
     '.github/workflows/codeql-analysis.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
-        - 'github/codeql-action@v4.39.4'
+        - 'github/codeql-action@v4.39.5'
     '.github/workflows/issue-check.yaml':
         - 'actions/checkout@v7.0.1'
         - 'open-policy-agent/setup-opa@v2.4.0'
@@ -53,7 +53,7 @@ workflows:
         - 'actions/download-artifact@v8.0.2'
         - 'actions/setup-go@v6.4.0'
         - 'actions/setup-go@v7.1.0'
-        - 'actions/setup-node@v7.1.0'
+        - 'actions/setup-node@v7.2.0'
         - 'actions/upload-artifact@v7.0.2'
         - 'bufbuild/buf-action@v1.7.0'
         - 'docker/setup-qemu-action@v4.4.0'
@@ -67,7 +67,7 @@ workflows:
     '.github/workflows/scorecards.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
-        - 'github/codeql-action@v4.39.4'
+        - 'github/codeql-action@v4.39.5'
         - 'ossf/scorecard-action@v2.6.0'
     '.github/workflows/test-envoy-with-opa.yaml':
         - 'actions/checkout@v7.0.1'
@@ -116,9 +116,9 @@ dependencies:
         commit: 'sha1-d1374f8ac74474200d16ef8ecee22c7ae7a51880'
         owner_id: 44036562
         repo_id: 196057608
-    'actions/setup-node@v7.1.0':
-        ref: 'v7.1.0'
-        commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
+    'actions/setup-node@v7.2.0':
+        ref: 'v7.2.0'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
     'actions/upload-artifact@v7.0.2':
@@ -146,14 +146,14 @@ dependencies:
         commit: 'sha1-33d7b85da1a04171e211befe2c739303b9a4c066'
         owner_id: 9919
         repo_id: 259445878
-    'github/codeql-action@v4.39.4':
-        ref: 'v4.39.4'
-        commit: 'sha1-1bd86f2fdb4b86187fa4059f16f31a3202acc9ea'
+    'github/codeql-action@v4.39.5':
+        ref: 'v4.39.5'
+        commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
-    'jdx/mise-action@v5.3.0':
-        ref: 'v5.3.0'
-        commit: 'sha1-924e7c586e33d7d4bae9c14e26c5d22e2beb6e78'
+    'jdx/mise-action@v5.6.0':
+        ref: 'v5.6.0'
+        commit: 'sha1-138657d3802327733c2c415677eb495ff96a46ca'
         owner_id: 216188
         repo_id: 738284564
     'lycheeverse/lychee-action@v2.9.0':
